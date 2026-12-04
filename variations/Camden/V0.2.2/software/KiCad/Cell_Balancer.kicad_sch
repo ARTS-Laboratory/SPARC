@@ -1797,8 +1797,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x11")
-		(at 74.93 83.82 0)
-		(mirror y)
+		(at 74.93 83.82 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1806,7 +1805,7 @@
 		(dnp no)
 		(uuid "2a828970-e1af-492b-bdac-db6cff77279f")
 		(property "Reference" "J2"
-			(at 72.39 82.5499 0)
+			(at 72.39 85.0901 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1815,7 +1814,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x11"
-			(at 72.39 85.0899 0)
+			(at 72.39 82.5501 0)
 			(effects
 				(font
 					(size 1.27 1.27)
