@@ -7209,7 +7209,7 @@
 		(layer "Edge.Cuts")
 		(uuid "966e3b83-ba65-4f63-9e4f-291b367f48fe")
 	)
-	(gr_text "Cebastione Bailey\nCell Balancer V.2.20\nARTS-Lab\n9-1-2026\n"
+	(gr_text "Cebastione Bailey\nCell Balancer V.2.20\nARTS-Lab\n12-7-2026\n"
 		(at 49.5 90.056092 0)
 		(layer "F.SilkS")
 		(uuid "9e37b519-d296-4d70-a4cf-0cebecffff1d")
