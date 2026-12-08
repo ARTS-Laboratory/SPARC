@@ -5,7 +5,7 @@ SPARC is an open-source, research-grade battery system (module/pack) designed to
 
 
 <p align="center">
-<img src="media/2026_November.png" alt="drawing" width="800"/> <br> 
+<img src="media/2026_November.png" alt="drawing" width="600"/> <br> 
 The SPARC system, showing the battery module.  
 </p>
 <p align="center">
